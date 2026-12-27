@@ -22,6 +22,7 @@ SCD-Labs/
 ├── ...
 └── Lab-11-Git-and-GitHub/
     ├── README.md
+    ├── Lab-Manual.pdf
     └── Code/
 ```
 
@@ -33,4 +34,5 @@ SCD-Labs/
 5. Created the public `SCD-Labs` repository on GitHub and pushed (`git push -u origin main`).
 
 ## Contents
+- `Lab-Manual.pdf` — Completed Lab 11 manual
 - `Code/` — Placeholder directory (`.gitkeep`; version-control and repository organization lab)

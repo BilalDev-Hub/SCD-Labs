@@ -74,6 +74,7 @@ SCD-Labs/
 │       └── uitu-student-portal/
 └── Lab-11-Git-and-GitHub/
     ├── README.md
+    ├── Lab-Manual.pdf
     └── Code/
 ```
 
