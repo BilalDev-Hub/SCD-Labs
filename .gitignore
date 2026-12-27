@@ -1,0 +1,24 @@
+# Node / Vite build outputs and dependencies
+node_modules/
+dist/
+.vite/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Lab 06 runtime checkpoint files
+checkpoint.json
+checkpoint.bak
+checkpoint.json.tmp
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
