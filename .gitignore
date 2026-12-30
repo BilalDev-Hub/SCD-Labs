@@ -1,16 +1,20 @@
 # Node / Vite build outputs and dependencies
 node_modules/
+build/
 dist/
 .vite/
 
-# Python caches and environments
+# Python caches, packaging, and environments
 __pycache__/
 *.py[cod]
+*$py.class
 *.egg-info/
+*.spec
 .venv/
 venv/
 .pytest_cache/
 .mypy_cache/
+.env
 
 # Lab 06 runtime checkpoint files
 checkpoint.json

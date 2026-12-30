@@ -1,0 +1,38 @@
+flowchart LR
+    User["Timetable Coordinator (User)"]
+    AI["AI Service"]
+
+    subgraph System["Smart University Timetable Generator"]
+        UC1(["Manage Courses (FR-01)"])
+        UC2(["Manage Instructors (FR-02)"])
+        UC3(["Manage Classrooms (FR-03)"])
+        UC4(["Manage Student Sections"])
+        UC5(["Define Scheduling Slots (FR-04)"])
+        UC6(["Generate Timetable (FR-05)"])
+        UC7(["View Timetable (FR-06)"])
+        UC8(["Edit Timetable (FR-07)"])
+        UC9(["Validate Timetable (FR-08)"])
+        UC10(["Save Timetable Data (FR-09)"])
+        UC11(["Export Timetable CSV/PDF (FR-09)"])
+        UC12(["Use AI Timetable Assistant (Sec 6)"])
+    end
+
+    User --> UC1
+    User --> UC2
+    User --> UC3
+    User --> UC4
+    User --> UC5
+    User --> UC6
+    User --> UC7
+    User --> UC8
+    User --> UC10
+    User --> UC11
+    User --> UC12
+
+    UC12 --> AI
+
+    UC6 -. "«include»" .-> UC9
+    UC8 -. "«include»" .-> UC9
+    UC12 -. "«include»" .-> UC9
+    UC10 -. "«include»" .-> UC9
+    UC12 -. "«extend»" .-> UC8

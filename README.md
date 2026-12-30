@@ -22,6 +22,7 @@ This repository contains all completed lab manuals, documentation, and source co
 | [Lab 09](Lab-09-Test-Driven-Development/) | Test-Driven Development (TDD) | Dec 7, 2026 | Temperature converter, string utilities, `BankAccount`, `ShoppingCart` + unit tests |
 | [Lab 10](Lab-10-GUI-Development-using-AI/) | GUI Development using AI | Dec 27, 2026 | UITU Student Portal (React 18 + Vite 6) with AI Academic Advisor Chatbot & screenshots |
 | [Lab 11](Lab-11-Git-and-GitHub/) | Git and GitHub | — | Structured `SCD-Labs` repository setup & version control workflow |
+| [Lab 12](Lab-12-Smart-University-Timetable-Generator/) | Smart University Timetable Generator | Dec 30, 2026 | Modular Python + PySide6 timetable app, design diagrams, `unittest` suite & AI Assistant |
 
 ## Repository Structure
 
@@ -72,10 +73,21 @@ SCD-Labs/
 │   ├── screenshots/
 │   └── Code/
 │       └── uitu-student-portal/
-└── Lab-11-Git-and-GitHub/
+├── Lab-11-Git-and-GitHub/
+│   ├── README.md
+│   ├── Lab-Manual.pdf
+│   └── Code/
+└── Lab-12-Smart-University-Timetable-Generator/
     ├── README.md
-    ├── Lab-Manual.pdf
     └── Code/
+        └── Smart-Timetable-Generator/
+            ├── README.md
+            ├── requirements.txt
+            ├── assets/
+            ├── data/
+            ├── docs/
+            ├── src/
+            └── tests/
 ```
 
 ## Quick Start
@@ -96,4 +108,15 @@ python -m unittest discover -s Lab-09-Test-Driven-Development/Code -p "test_shop
 cd Lab-10-GUI-Development-using-AI/Code/uitu-student-portal
 npm install
 npm run dev
+```
+
+### Lab 12 — Smart University Timetable Generator (Python + PySide6)
+```bash
+cd Lab-12-Smart-University-Timetable-Generator/Code/Smart-Timetable-Generator
+# Run unit tests (headless, no GUI needed)
+python -m unittest discover -s tests -v
+
+# Install dependencies and launch the desktop app
+pip install -r requirements.txt
+python src/main.py
 ```

@@ -1,0 +1,141 @@
+classDiagram
+    class Course {
+        +str course_code
+        +str title
+        +int credit_hours
+        +int weekly_sessions
+        +str instructor_id
+        +str section_id
+        +bool requires_lab
+        +to_dict() dict
+        +from_dict(data: dict) Course
+    }
+
+    class Instructor {
+        +str instructor_id
+        +str name
+        +List~str~ assigned_courses
+        +List~str~ available_slots
+        +is_available(slot_id: str) bool
+        +to_dict() dict
+        +from_dict(data: dict) Instructor
+    }
+
+    class Classroom {
+        +str room_number
+        +int capacity
+        +str room_type
+        +is_suitable_for(requires_lab: bool, section_size: int) bool
+        +to_dict() dict
+        +from_dict(data: dict) Classroom
+    }
+
+    class StudentSection {
+        +str section_id
+        +str name
+        +int student_count
+        +to_dict() dict
+        +from_dict(data: dict) StudentSection
+    }
+
+    class TimeSlot {
+        +str slot_id
+        +str day
+        +str start_time
+        +str end_time
+        +overlaps_with(other: TimeSlot) bool
+        +to_dict() dict
+        +from_dict(data: dict) TimeSlot
+    }
+
+    class TimetableEntry {
+        +str entry_id
+        +str course_code
+        +str instructor_id
+        +str room_number
+        +str section_id
+        +str slot_id
+        +to_dict() dict
+        +from_dict(data: dict) TimetableEntry
+    }
+
+    class Conflict {
+        +str constraint_type
+        +str message
+        +List~str~ entry_ids
+    }
+
+    class Timetable {
+        +List~TimetableEntry~ entries
+        +bool is_valid
+        +add_entry(entry: TimetableEntry) void
+        +update_entry(entry_id: str, updates: dict) bool
+        +remove_entry(entry_id: str) bool
+        +get_entry(entry_id: str) TimetableEntry
+        +get_entries_by_day(day: str) List~TimetableEntry~
+        +to_dict() dict
+        +from_dict(data: dict) Timetable
+    }
+
+    class TimetableValidator {
+        +validate_timetable(timetable: Timetable, context: dict) List~Conflict~
+        +validate_entry(entry: TimetableEntry, existing: List~TimetableEntry~, context: dict) List~Conflict~
+        +check_instructor_conflict(entry: TimetableEntry, existing: List~TimetableEntry~, slots: dict) List~Conflict~
+        +check_room_conflict(entry: TimetableEntry, existing: List~TimetableEntry~, slots: dict) List~Conflict~
+        +check_section_conflict(entry: TimetableEntry, existing: List~TimetableEntry~, slots: dict) List~Conflict~
+        +check_instructor_availability(entry: TimetableEntry, instructor: Instructor) Conflict
+        +check_room_capacity(entry: TimetableEntry, room: Classroom, section: StudentSection) Conflict
+        +check_room_type(entry: TimetableEntry, course: Course, room: Classroom) Conflict
+    }
+
+    class Scheduler {
+        +List~Course~ courses
+        +Dict~str, Instructor~ instructors
+        +Dict~str, Classroom~ classrooms
+        +Dict~str, StudentSection~ sections
+        +Dict~str, TimeSlot~ time_slots
+        +TimetableValidator validator
+        +generate_timetable() Timetable
+        +apply_edit(timetable: Timetable, entry_id: str, new_slot_id: str, new_room_number: str, new_instructor_id: str) ValidationResult
+    }
+
+    class DataManager {
+        +load_dataset(filepath: str) dict
+        +save_dataset(filepath: str, data: dict) void
+        +save_timetable(filepath: str, timetable: Timetable) void
+        +load_timetable(filepath: str) Timetable
+        +export_csv(filepath: str, timetable: Timetable) void
+        +export_pdf(filepath: str, timetable: Timetable) void
+    }
+
+    class AIAssistant {
+        +str provider
+        +propose_change(request_text: str, timetable: Timetable, context: dict) dict
+        +validate_proposal(proposal: dict, timetable: Timetable, validator: TimetableValidator) List~Conflict~
+    }
+
+    Timetable "1" *-- "0..*" TimetableEntry : contains
+    Scheduler "1" *-- "1" TimetableValidator : uses
+    Scheduler "1" o-- "0..*" Course : schedules
+    Scheduler "1" o-- "0..*" Instructor : references
+    Scheduler "1" o-- "0..*" Classroom : references
+    Scheduler "1" o-- "0..*" StudentSection : references
+    Scheduler "1" o-- "0..*" TimeSlot : references
+    Scheduler ..> Timetable : produces
+    TimetableValidator ..> Conflict : returns
+    TimetableValidator ..> Timetable : validates
+    TimetableValidator ..> TimeSlot : checks overlap
+    TimetableValidator ..> Instructor : checks availability
+    TimetableValidator ..> Classroom : checks type & capacity
+    TimetableValidator ..> StudentSection : checks size
+    TimetableValidator ..> Course : checks lab req
+    Instructor "1" --> "0..*" Course : teaches
+    StudentSection "1" --> "0..*" Course : enrolls in
+    TimetableEntry "0..*" --> "1" Course : schedules
+    TimetableEntry "0..*" --> "1" Instructor : taught by
+    TimetableEntry "0..*" --> "1" Classroom : held in
+    TimetableEntry "0..*" --> "1" StudentSection : for section
+    TimetableEntry "0..*" --> "1" TimeSlot : placed in
+    DataManager ..> Timetable : persists/exports
+    AIAssistant ..> Timetable : proposes edit for
+    AIAssistant ..> TimetableValidator : validates via

@@ -1,0 +1,520 @@
+{
+  "working_days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+  ],
+  "time_slots": [
+    { "slot_id": "MON-1", "day": "Monday", "start_time": "08:30", "end_time": "09:25" },
+    { "slot_id": "MON-2", "day": "Monday", "start_time": "09:30", "end_time": "10:25" },
+    { "slot_id": "MON-3", "day": "Monday", "start_time": "10:30", "end_time": "11:25" },
+    { "slot_id": "MON-4", "day": "Monday", "start_time": "11:30", "end_time": "12:25" },
+    { "slot_id": "MON-5", "day": "Monday", "start_time": "13:30", "end_time": "14:25" },
+    { "slot_id": "MON-6", "day": "Monday", "start_time": "14:30", "end_time": "15:25" },
+    { "slot_id": "TUE-1", "day": "Tuesday", "start_time": "08:30", "end_time": "09:25" },
+    { "slot_id": "TUE-2", "day": "Tuesday", "start_time": "09:30", "end_time": "10:25" },
+    { "slot_id": "TUE-3", "day": "Tuesday", "start_time": "10:30", "end_time": "11:25" },
+    { "slot_id": "TUE-4", "day": "Tuesday", "start_time": "11:30", "end_time": "12:25" },
+    { "slot_id": "TUE-5", "day": "Tuesday", "start_time": "13:30", "end_time": "14:25" },
+    { "slot_id": "TUE-6", "day": "Tuesday", "start_time": "14:30", "end_time": "15:25" },
+    { "slot_id": "WED-1", "day": "Wednesday", "start_time": "08:30", "end_time": "09:25" },
+    { "slot_id": "WED-2", "day": "Wednesday", "start_time": "09:30", "end_time": "10:25" },
+    { "slot_id": "WED-3", "day": "Wednesday", "start_time": "10:30", "end_time": "11:25" },
+    { "slot_id": "WED-4", "day": "Wednesday", "start_time": "11:30", "end_time": "12:25" },
+    { "slot_id": "WED-5", "day": "Wednesday", "start_time": "13:30", "end_time": "14:25" },
+    { "slot_id": "WED-6", "day": "Wednesday", "start_time": "14:30", "end_time": "15:25" },
+    { "slot_id": "THU-1", "day": "Thursday", "start_time": "08:30", "end_time": "09:25" },
+    { "slot_id": "THU-2", "day": "Thursday", "start_time": "09:30", "end_time": "10:25" },
+    { "slot_id": "THU-3", "day": "Thursday", "start_time": "10:30", "end_time": "11:25" },
+    { "slot_id": "THU-4", "day": "Thursday", "start_time": "11:30", "end_time": "12:25" },
+    { "slot_id": "THU-5", "day": "Thursday", "start_time": "13:30", "end_time": "14:25" },
+    { "slot_id": "THU-6", "day": "Thursday", "start_time": "14:30", "end_time": "15:25" },
+    { "slot_id": "FRI-1", "day": "Friday", "start_time": "08:30", "end_time": "09:25" },
+    { "slot_id": "FRI-2", "day": "Friday", "start_time": "09:30", "end_time": "10:25" },
+    { "slot_id": "FRI-3", "day": "Friday", "start_time": "10:30", "end_time": "11:25" },
+    { "slot_id": "FRI-4", "day": "Friday", "start_time": "11:30", "end_time": "12:25" },
+    { "slot_id": "FRI-5", "day": "Friday", "start_time": "13:30", "end_time": "14:25" },
+    { "slot_id": "FRI-6", "day": "Friday", "start_time": "14:30", "end_time": "15:25" }
+  ],
+  "student_sections": [
+    {
+      "section_id": "BS-SE-6A",
+      "name": "BS Software Engineering - Semester VI (Section A)",
+      "student_count": 45
+    },
+    {
+      "section_id": "BS-SE-6B",
+      "name": "BS Software Engineering - Semester VI (Section B)",
+      "student_count": 42
+    }
+  ],
+  "classrooms": [
+    { "room_number": "R-301", "capacity": 50, "room_type": "lecture" },
+    { "room_number": "R-302", "capacity": 50, "room_type": "lecture" },
+    { "room_number": "R-303", "capacity": 50, "room_type": "lecture" },
+    { "room_number": "R-401", "capacity": 45, "room_type": "lecture" },
+    { "room_number": "CL-LIB", "capacity": 50, "room_type": "lecture" },
+    { "room_number": "R-202", "capacity": 30, "room_type": "lecture" },
+    { "room_number": "CS LAB", "capacity": 45, "room_type": "lab" },
+    { "room_number": "CL-II", "capacity": 45, "room_type": "lab" }
+  ],
+  "instructors": [
+    {
+      "instructor_id": "INS-01",
+      "name": "Dr. Kashif Mehmood",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "WED-1", "WED-2", "WED-3", "WED-4",
+        "THU-1", "THU-2", "THU-3", "THU-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-02",
+      "name": "Dr. Muhammad Wasim",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "WED-1", "WED-2", "WED-3", "WED-4",
+        "THU-1", "THU-2", "THU-3", "THU-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-03",
+      "name": "Dr. Syed Anwer Ali Zaidi",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4", "MON-5", "MON-6",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "WED-1", "WED-2", "WED-3", "WED-4", "WED-5", "WED-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-04",
+      "name": "Dr. Adnan Ahmed Siddiqui",
+      "assigned_courses": [],
+      "available_slots": [
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "WED-1", "WED-2", "WED-3", "WED-4", "WED-5", "WED-6",
+        "THU-1", "THU-2", "THU-3", "THU-4", "THU-5", "THU-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-05",
+      "name": "Dr. Syed Imran Jami",
+      "assigned_courses": ["CSC-315"],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4", "MON-5", "MON-6",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "WED-1", "WED-2", "WED-3", "WED-4", "WED-5", "WED-6",
+        "THU-1", "THU-2", "THU-3", "THU-4", "THU-5", "THU-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-06",
+      "name": "Dr. Shaukat Wasi",
+      "assigned_courses": ["CSC-302"],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4", "MON-5", "MON-6",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "WED-1", "WED-2", "WED-3", "WED-4", "WED-5", "WED-6",
+        "THU-1", "THU-2", "THU-3", "THU-4", "THU-5", "THU-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-07",
+      "name": "Mr. Syed Shomaail Mansoor Jafri",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "WED-1", "WED-2", "WED-3", "WED-4",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-08",
+      "name": "Mr. Mujeeb ur Rehman",
+      "assigned_courses": ["CSE-304"],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4", "MON-5", "MON-6",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "THU-1", "THU-2", "THU-3", "THU-4", "THU-5", "THU-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-09",
+      "name": "Mr. Anees Ahmed",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-3", "MON-4", "MON-5", "MON-6",
+        "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "THU-3", "THU-4", "THU-5", "THU-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-10",
+      "name": "Engr. Usman Waheed",
+      "assigned_courses": ["CSE-301"],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4", "MON-5", "MON-6",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "THU-1", "THU-2", "THU-3", "THU-4", "THU-5", "THU-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-11",
+      "name": "Dr. Lubaid Ahmed",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4", "MON-5", "MON-6",
+        "WED-1", "WED-2", "WED-3", "WED-4", "WED-5", "WED-6",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4", "FRI-5", "FRI-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-12",
+      "name": "Engr. Dr. Fauzan Saeed",
+      "assigned_courses": ["CNS-302"],
+      "available_slots": [
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "WED-1", "WED-2", "WED-3", "WED-4", "WED-5", "WED-6",
+        "THU-1", "THU-2", "THU-3", "THU-4", "THU-5", "THU-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-13",
+      "name": "Mr. Zeeshan Saleem Khan",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-14",
+      "name": "Engr. Dr. Farhan Ahmed Karim",
+      "assigned_courses": [],
+      "available_slots": [
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "WED-1", "WED-2", "WED-3", "WED-4",
+        "THU-1", "THU-2", "THU-3", "THU-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-15",
+      "name": "Engr. Shaheer Ahmed",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "WED-1", "WED-2", "WED-3", "WED-4",
+        "THU-1", "THU-2", "THU-3", "THU-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-16",
+      "name": "Engr. Dr. Mirza M. Farrukh Waheed Baig",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-2", "MON-3", "MON-4", "MON-5",
+        "TUE-2", "TUE-3", "TUE-4", "TUE-5",
+        "THU-2", "THU-3", "THU-4", "THU-5"
+      ]
+    },
+    {
+      "instructor_id": "INS-17",
+      "name": "Engr. Syed Muhammad Naveed Ul Haq",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4", "MON-5", "MON-6",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4", "FRI-5", "FRI-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-18",
+      "name": "Mr. Syed Adeel Ali",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "WED-1", "WED-2", "WED-3", "WED-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-19",
+      "name": "Mr. Jawwad Ahmed Bhutta",
+      "assigned_courses": [],
+      "available_slots": [
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "THU-1", "THU-2", "THU-3", "THU-4",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-20",
+      "name": "Mr. Muhammad Waqas Pasha",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "WED-1", "WED-2", "WED-3", "WED-4",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-21",
+      "name": "Mr. Muhammad Asif Jamal",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-3", "MON-4", "MON-5", "MON-6",
+        "WED-3", "WED-4", "WED-5", "WED-6",
+        "THU-3", "THU-4", "THU-5", "THU-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-22",
+      "name": "Engr. Rabbia Zuberi",
+      "assigned_courses": [],
+      "available_slots": [
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "WED-1", "WED-2", "WED-3", "WED-4", "WED-5", "WED-6",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-23",
+      "name": "Ms. Fatima Shakeel",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "THU-1", "THU-2", "THU-3", "THU-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-24",
+      "name": "Ms. Rameen Anwar",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "WED-1", "WED-2", "WED-3", "WED-4",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-25",
+      "name": "Mr. Muhammad Timur",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-2", "MON-3", "MON-4", "MON-5",
+        "TUE-2", "TUE-3", "TUE-4", "TUE-5",
+        "WED-2", "WED-3", "WED-4", "WED-5"
+      ]
+    },
+    {
+      "instructor_id": "INS-26",
+      "name": "Ms. Amna Umer",
+      "assigned_courses": [],
+      "available_slots": [
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "THU-1", "THU-2", "THU-3", "THU-4",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-27",
+      "name": "Mr. Talha Ahmed",
+      "assigned_courses": ["CSE-301P"],
+      "available_slots": [
+        "MON-5", "MON-6",
+        "WED-5", "WED-6",
+        "FRI-5", "FRI-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-28",
+      "name": "Ms. Laiba Mughal",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "WED-1", "WED-2", "WED-3", "WED-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-29",
+      "name": "Ms. Arifa Asim",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-3", "MON-4", "MON-5", "MON-6",
+        "TUE-3", "TUE-4", "TUE-5", "TUE-6",
+        "FRI-3", "FRI-4", "FRI-5", "FRI-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-30",
+      "name": "Ms. Samra Hassan",
+      "assigned_courses": [],
+      "available_slots": [
+        "WED-1", "WED-2", "WED-3", "WED-4", "WED-5", "WED-6",
+        "THU-1", "THU-2", "THU-3", "THU-4", "THU-5", "THU-6",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-31",
+      "name": "Engr. Farhat Hasnain Naqvi",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4", "MON-5", "MON-6",
+        "THU-1", "THU-2", "THU-3", "THU-4", "THU-5", "THU-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-32",
+      "name": "Ms. Hafsa Sohaib",
+      "assigned_courses": [],
+      "available_slots": [
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "WED-1", "WED-2", "WED-3", "WED-4",
+        "FRI-1", "FRI-2", "FRI-3", "FRI-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-33",
+      "name": "Mr. Shayyan Hassan Baig",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "TUE-1", "TUE-2", "TUE-3", "TUE-4",
+        "THU-1", "THU-2", "THU-3", "THU-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-34",
+      "name": "Ms. Nazish Ajaz",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-3", "MON-4", "MON-5", "MON-6",
+        "WED-3", "WED-4", "WED-5", "WED-6",
+        "FRI-3", "FRI-4", "FRI-5", "FRI-6"
+      ]
+    },
+    {
+      "instructor_id": "INS-35",
+      "name": "Mr. Abdul Rehman",
+      "assigned_courses": [],
+      "available_slots": [
+        "MON-1", "MON-2", "MON-3", "MON-4",
+        "WED-1", "WED-2", "WED-3", "WED-4",
+        "THU-1", "THU-2", "THU-3", "THU-4"
+      ]
+    },
+    {
+      "instructor_id": "INS-36",
+      "name": "Ms. Hadiqa Mehdi",
+      "assigned_courses": [],
+      "available_slots": [
+        "TUE-2", "TUE-3", "TUE-4", "TUE-5",
+        "THU-2", "THU-3", "THU-4", "THU-5",
+        "FRI-2", "FRI-3", "FRI-4", "FRI-5"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "course_code": "CNS-302",
+      "title": "Information Security",
+      "credit_hours": 3,
+      "weekly_sessions": 3,
+      "instructor_id": "INS-12",
+      "section_id": "BS-SE-6A",
+      "requires_lab": false
+    },
+    {
+      "course_code": "CSC-302",
+      "title": "Parallel and Distributed Computing",
+      "credit_hours": 3,
+      "weekly_sessions": 3,
+      "instructor_id": "INS-06",
+      "section_id": "BS-SE-6A",
+      "requires_lab": false
+    },
+    {
+      "course_code": "CSC-315",
+      "title": "Data Warehousing and Data Mining",
+      "credit_hours": 3,
+      "weekly_sessions": 3,
+      "instructor_id": "INS-05",
+      "section_id": "BS-SE-6A",
+      "requires_lab": false
+    },
+    {
+      "course_code": "CSE-301",
+      "title": "Software Construction and Development",
+      "credit_hours": 2,
+      "weekly_sessions": 2,
+      "instructor_id": "INS-10",
+      "section_id": "BS-SE-6A",
+      "requires_lab": false
+    },
+    {
+      "course_code": "CSE-304",
+      "title": "Software Project Management",
+      "credit_hours": 3,
+      "weekly_sessions": 3,
+      "instructor_id": "INS-08",
+      "section_id": "BS-SE-6A",
+      "requires_lab": false
+    },
+    {
+      "course_code": "CSE-301P",
+      "title": "Software Construction and Development Lab",
+      "credit_hours": 1,
+      "weekly_sessions": 1,
+      "instructor_id": "INS-27",
+      "section_id": "BS-SE-6A",
+      "requires_lab": true
+    },
+    {
+      "course_code": "CSE-301",
+      "title": "Software Construction and Development",
+      "credit_hours": 2,
+      "weekly_sessions": 2,
+      "instructor_id": "INS-10",
+      "section_id": "BS-SE-6B",
+      "requires_lab": false
+    },
+    {
+      "course_code": "CSE-301P",
+      "title": "Software Construction and Development Lab",
+      "credit_hours": 1,
+      "weekly_sessions": 1,
+      "instructor_id": "INS-27",
+      "section_id": "BS-SE-6B",
+      "requires_lab": true
+    },
+    {
+      "course_code": "CSE-304",
+      "title": "Software Project Management",
+      "credit_hours": 3,
+      "weekly_sessions": 3,
+      "instructor_id": "INS-08",
+      "section_id": "BS-SE-6B",
+      "requires_lab": false
+    },
+    {
+      "course_code": "CNS-302",
+      "title": "Information Security",
+      "credit_hours": 3,
+      "weekly_sessions": 3,
+      "instructor_id": "INS-12",
+      "section_id": "BS-SE-6B",
+      "requires_lab": false
+    }
+  ]
+}

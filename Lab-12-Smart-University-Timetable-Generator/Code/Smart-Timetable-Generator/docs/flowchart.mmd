@@ -1,0 +1,44 @@
+flowchart TD
+    Start(["Start Application"]) --> Load["Load Dataset (sample_data.json) or Manage Entities"]
+    Load --> Manage["Add / Update / Remove Courses, Instructors, Classrooms, Sections, Time Slots"]
+    Manage --> InputValid{"Are inputs valid?"}
+    InputValid -- No --> InputErr["Display Input Validation Error"]
+    InputErr --> Manage
+    InputValid -- Yes --> Generate["Generate Timetable (Scheduler.generate_timetable)"]
+    Generate --> ValidateGen["Run Conflict Checker (All 6 Constraints)"]
+    ValidateGen --> GenConflict{"Any conflicts detected?"}
+    GenConflict -- Yes --> MarkInvalid["Mark Timetable Invalid and Report Conflicts"]
+    MarkInvalid --> Manage
+    GenConflict -- No --> MarkValid["Mark Timetable Valid and Display Weekly Timetable"]
+
+    MarkValid --> Action{"Select User Action"}
+
+    Action -- Edit Timetable --> EditForm["Select Entry and Enter Proposed Changes"]
+    EditForm --> ValidateEdit["Run Conflict Checker on Proposed Edit"]
+    ValidateEdit --> EditValid{"Is edit valid?"}
+    EditValid -- No --> RejectEdit["Reject Edit and Show Conflict Report"]
+    RejectEdit --> MarkValid
+    EditValid -- Yes --> ApplyEdit["Apply Edit and Refresh Weekly View"]
+    ApplyEdit --> MarkValid
+
+    Action -- AI Assistant --> AIReq["Enter Natural-Language Request"]
+    AIReq --> AIPropose["AI Service Generates Structured Proposal"]
+    AIPropose --> ValidateAI["Run Conflict Checker on AI Proposal"]
+    ValidateAI --> AIValid{"Is proposal valid?"}
+    AIValid -- No --> RejectAI["Reject Proposal and Report Conflicts"]
+    RejectAI --> MarkValid
+    AIValid -- Yes --> ShowProposal["Display Proposal for User Review"]
+    ShowProposal --> ConfirmAI{"User confirms proposal?"}
+    ConfirmAI -- No --> DiscardAI["Discard AI Proposal"]
+    DiscardAI --> MarkValid
+    ConfirmAI -- Yes --> ApplyAI["Apply Change and Refresh Weekly View"]
+    ApplyAI --> MarkValid
+
+    Action -- Save / Export --> SaveCheck{"Is timetable valid?"}
+    SaveCheck -- No --> BlockSave["Block Save/Export and Show Error"]
+    BlockSave --> MarkValid
+    SaveCheck -- Yes --> SaveOut["Save JSON (timetable.json) and/or Export CSV/PDF"]
+    SaveOut --> MarkValid
+
+    Action -- Manage Data --> Manage
+    Action -- Exit --> End(["End"])
