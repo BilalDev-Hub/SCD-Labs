@@ -4,6 +4,7 @@
 - **Course:** CSE-301 — Software Construction and Development (Fall 2026)
 - **Student:** Muhammad Bilal (`24SP-010-SE`)
 - **Date:** December 30, 2026
+- **Lab Manual:** [`Lab-Manual.pdf`](Lab-Manual.pdf) (14 pages — design diagrams, live UI screenshots, AI workflow, code excerpts, and unit test verification)
 - **Repository:** [https://github.com/BilalDev-Hub/SCD-Labs](https://github.com/BilalDev-Hub/SCD-Labs)
 
 ## Objective
@@ -46,10 +47,46 @@ All design artifacts and diagrams are in [`Code/Smart-Timetable-Generator/docs/`
 ### Application Flowchart
 ![Application Flowchart](Code/Smart-Timetable-Generator/docs/flowchart.png)
 
+## UI Screenshots
+
+### Weekly Timetable View
+![Weekly Timetable View](screenshots/01-weekly-timetable.png)
+
+### Courses Management Tab
+![Courses Management Tab](screenshots/02-courses.png)
+
+### Instructors Management Tab
+![Instructors Management Tab](screenshots/03-instructors.png)
+
+### Classrooms Management Tab
+![Classrooms Management Tab](screenshots/04-classrooms.png)
+
+### Sections & Time Slots Tab
+![Sections and Time Slots Tab](screenshots/05-sections-slots.png)
+
+### Edit Scheduled Entry Dialog
+![Edit Scheduled Entry Dialog](screenshots/06-edit-entry-dialog.png)
+
+### AI Assistant — Valid Move Proposal
+![AI Assistant Valid Move Proposal](screenshots/07-ai-assistant-valid.png)
+
+### AI Assistant — Conflict Blocked by Validator
+![AI Assistant Conflict Blocked](screenshots/08-ai-assistant-conflict.png)
+
 ## Contents
 ```text
 Lab-12-Smart-University-Timetable-Generator/
 ├── README.md
+├── Lab-Manual.pdf
+├── screenshots/
+│   ├── 01-weekly-timetable.png
+│   ├── 02-courses.png
+│   ├── 03-instructors.png
+│   ├── 04-classrooms.png
+│   ├── 05-sections-slots.png
+│   ├── 06-edit-entry-dialog.png
+│   ├── 07-ai-assistant-valid.png
+│   └── 08-ai-assistant-conflict.png
 └── Code/
     └── Smart-Timetable-Generator/
         ├── README.md
